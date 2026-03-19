@@ -1,0 +1,335 @@
+/* ── Base Reset ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #0a0a0a 0%, #1b0028 50%, #0c0f3a 100%);
+  color: white;
+  min-height: 100vh;
+}
+
+/* ── Layout ── */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.back-btn {
+  background: #7a1fa8;
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+.category-bar {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 20px 0;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #7a1fa8;
+}
+
+.category-bar a {
+  background: #7a1fa8;
+  color: white;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+/* ── Skin Card Section ── */
+.top-section {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.skin-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(150,100,255,0.4);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(120,70,255,0.4);
+  backdrop-filter: blur(5px);
+}
+
+.skin-card h2 {
+  font-size: 24px;
+  color: #f5d0fe;
+  margin-left: 4px;
+}
+
+/* ── Main Content Row ── */
+.content-row {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 20px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+/* ── Hero Image ── */
+.aamon {
+  width: 260px;
+  height: auto;
+  flex-shrink: 0;
+  border-radius: 15px;
+  border: 2px solid mediumpurple;
+  display: block;
+}
+
+/* ── Skill GIF Column ── */
+.skill-section {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.skill-section img {
+  width: 180px;
+  height: auto;
+  border-radius: 15px;
+  border: 2px solid mediumpurple;
+  display: block;
+}
+
+/* ── Right Panel (download + skill icons) ── */
+.right-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+  min-width: 160px;
+}
+
+/* ── Download Boxes ── */
+.download,
+.download1,
+.download2 {
+  width: 100%;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(150,100,255,0.4);
+  padding: 16px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(120,70,255,0.4);
+  backdrop-filter: blur(5px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.download h1,
+.download1 h1,
+.download2 h1 {
+  font-size: 18px;
+  color: #f5d0fe;
+  margin: 4px 0;
+  text-align: center;
+}
+
+.download a,
+.download1 a,
+.download2 a {
+  font-size: 18px;
+  color: #f5d0fe;
+  font-weight: bold;
+  text-decoration: none;
+  position: relative;
+  display: block;
+  transition: transform 0.1s;
+  margin: 4px 0;
+  text-align: center;
+}
+
+/* ── Skill Icon Rows ── */
+.skillicons,
+.skilliconsadapt,
+.skilliconsadapt1 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  width: 100%;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(150,100,255,0.4);
+  padding: 12px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(120,70,255,0.4);
+  backdrop-filter: blur(5px);
+}
+
+.skillicons img,
+.skilliconsadapt img,
+.skilliconsadapt1 img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+}
+
+/* ── Gradient Title Spans ── */
+.starlight {
+  background-image: linear-gradient(180deg, #faf0bd, #ddc4cf, #cba7b3);
+background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.elite {
+  background-image: linear-gradient(180deg, #def0ef, #ebfdfb, #cceee5);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.soulvessel {
+  background-image: linear-gradient(180deg, #eed682, #e6ba53, #d19252);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+.collector {
+  background-image: linear-gradient(180deg, #c4aaa1, #d2b69f, #ffecbe);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+/* ── Download Animation ── */
+.download a h1,
+.download1 a h1,
+.download2 a h1 {
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.download a.downloading h1,
+.download1 a.downloading h1,
+.download2 a.downloading h1 {
+  animation: downloadPulse 1.2s ease forwards;
+}
+
+@keyframes downloadPulse {
+  0%   { transform: translateY(0) scale(1);       opacity: 1;   color: #f5d0fe; }
+  15%  { transform: translateY(-4px) scale(1.08);               color: #c084fc; }
+  30%  { transform: translateY(6px) scale(0.95);                color: #a855f7; }
+  50%  { transform: translateY(0) scale(1);       opacity: 0.6;                }
+  65%  { transform: translateY(-3px) scale(1.04); opacity: 1;   color: #86efac; }
+  80%  { transform: translateY(0) scale(1);                     color: #4ade80; }
+  100% { transform: translateY(0) scale(1);                     color: #f5d0fe; }
+}
+
+.download-particles { position: absolute; top: 50%; left: 50%; pointer-events: none; }
+
+.particle {
+  position: absolute;
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: #c084fc;
+  opacity: 0;
+  transform: translate(-50%,-50%);
+}
+
+.download a.downloading .particle,
+.download1 a.downloading .particle,
+.download2 a.downloading .particle {
+  animation: particleBurst 0.8s ease forwards;
+}
+
+.download a.downloading .particle:nth-child(1),
+.download1 a.downloading .particle:nth-child(1),
+.download2 a.downloading .particle:nth-child(1) { animation-delay: 0s;    --dx: -40px; --dy: -30px; background: #f0abfc; }
+.download a.downloading .particle:nth-child(2),
+.download1 a.downloading .particle:nth-child(2),
+.download2 a.downloading .particle:nth-child(2) { animation-delay: 0.05s; --dx:  40px; --dy: -30px; background: #a78bfa; }
+.download a.downloading .particle:nth-child(3),
+.download1 a.downloading .particle:nth-child(3),
+.download2 a.downloading .particle:nth-child(3) { animation-delay: 0.1s;  --dx: -50px; --dy:  10px; background: #67e8f9; }
+.download a.downloading .particle:nth-child(4),
+.download1 a.downloading .particle:nth-child(4),
+.download2 a.downloading .particle:nth-child(4) { animation-delay: 0.05s; --dx:  50px; --dy:  10px; background: #86efac; }
+.download a.downloading .particle:nth-child(5),
+.download1 a.downloading .particle:nth-child(5),
+.download2 a.downloading .particle:nth-child(5) { animation-delay: 0.15s; --dx:   0px; --dy: -50px; background: #fde68a; }
+.download a.downloading .particle:nth-child(6),
+.download1 a.downloading .particle:nth-child(6),
+.download2 a.downloading .particle:nth-child(6) { animation-delay: 0.1s;  --dx:   0px; --dy:  40px; background: #f9a8d4; }
+
+@keyframes particleBurst {
+  0%   { opacity: 1;   transform: translate(-50%,-50%) translate(0,0) scale(1); }
+  80%  { opacity: 0.6; transform: translate(-50%,-50%) translate(var(--dx),var(--dy)) scale(0.5); }
+  100% { opacity: 0;   transform: translate(-50%,-50%) translate(var(--dx),var(--dy)) scale(0); }
+}
+
+/* ── Tablet ── */
+@media (max-width: 900px) {
+  .aamon { width: 220px; }
+  .skill-section img { width: 150px; }
+}
+
+/* ── Mobile ── */
+@media (max-width: 600px) {
+  .content-row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .aamon {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .skill-section {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 100%;
+  }
+
+  .skill-section img {
+    width: calc(50% - 6px);
+    max-width: 160px;
+  }
+
+  .right-panel {
+    width: 100%;
+  }
+
+  .skillicons,
+  .skilliconsadapt,
+  .skilliconsadapt1 {
+    justify-content: center;
+  }
+
+  .skillicons img,
+  .skilliconsadapt img,
+  .skilliconsadapt1 img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .skin-card h2 {
+    font-size: 20px;
+    text-align: center;
+    margin-left: 0;
+  }
+}

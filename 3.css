@@ -1,0 +1,143 @@
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    overflow: hidden;
+  }
+
+  .solar-system {
+    position: relative;
+    width: 0; height: 0;
+  }
+
+  .sun {
+    width: 80px; height: 80px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #fff5a0, #ffcc00 40%, #ff6600 70%, #8b2500);
+    box-shadow: 0 0 40px #ff9900, 0 0 80px #ff660055;
+    position: absolute;
+    transform: translate(-50%, -50%);
+  }
+
+  .orbit {
+    position: absolute;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.07);
+    transform: translate(-50%, -50%);
+    animation: spin linear infinite;
+  }
+
+  .planet-dot {
+    position: absolute;
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  @keyframes spin { to { transform: translate(-50%, -50%) rotate(360deg); } }
+
+  .orbit.mercury {
+    width: 130px; height: 130px;
+    animation-duration: 4s;
+  }
+  .orbit.mercury .planet-dot {
+    width: 18px; height: 18px;
+    right: -9px; margin-top: -9px;
+    background: radial-gradient(circle at 35% 35%, #e8e8e8, #a8a8a8 50%, #4a4a4a 80%, #2a2a2a);
+    box-shadow: 0 0 8px #aaaaaa88;
+  }
+
+  .orbit.venus {
+    width: 200px; height: 200px;
+    animation-duration: 10s;
+  }
+  .orbit.venus .planet-dot {
+    width: 28px; height: 28px;
+    right: -14px; margin-top: -14px;
+    background: radial-gradient(circle at 35% 35%, #fff5cc, #e8c96e 45%, #c9903a 75%, #7a4a10);
+    box-shadow: 0 0 10px #c9903a66;
+  }
+
+  .orbit.earth {
+    width: 280px; height: 280px;
+    animation-duration: 16s;
+  }
+  .orbit.earth .planet-dot {
+    width: 30px; height: 30px;
+    right: -15px; margin-top: -15px;
+    background: radial-gradient(circle at 35% 35%, #a8d8f0, #4a90d9 40%, #1a5c2a 65%, #0a3a18);
+    box-shadow: 0 0 10px #4a90d966;
+  }
+
+  .orbit.mars {
+    width: 360px; height: 360px;
+    animation-duration: 30s;
+  }
+  .orbit.mars .planet-dot {
+    width: 24px; height: 24px;
+    right: -12px; margin-top: -12px;
+    background: radial-gradient(circle at 35% 35%, #ffb899, #d95a2a 45%, #8b2200 75%, #4a1000);
+    box-shadow: 0 0 9px #d95a2a66;
+  }
+
+  .orbit.jupiter {
+    width: 480px; height: 480px;
+    animation-duration: 90s;
+  }
+  .orbit.jupiter .planet-dot {
+    width: 54px; height: 54px;
+    right: -27px; margin-top: -27px;
+    background: radial-gradient(circle at 35% 35%, #f5deb3, #c8a06e 30%, #a0704a 55%, #6a3a20);
+    box-shadow: 0 0 14px #a0704a66;
+  }
+
+  .orbit.saturn {
+    width: 600px; height: 600px;
+    animation-duration: 220s;
+  }
+  .orbit.saturn .planet-dot {
+    width: 46px; height: 46px;
+    right: -23px; margin-top: -23px;
+    background: radial-gradient(circle at 35% 35%, #f5e8c8, #d4b896 35%, #b08060 60%, #6a4030);
+    box-shadow: 0 0 12px #b0806066;
+  }
+  .saturn-ring {
+    position: absolute;
+    width: 80px; height: 20px;
+    border-radius: 50%;
+    border-top: 5px solid rgba(200,170,110,0.85);
+    border-bottom: 5px solid rgba(200,170,110,0.85);
+    border-left: 5px solid rgba(200,170,110,0.15);
+    border-right: 5px solid rgba(200,170,110,0.15);
+    box-shadow: 0 0 0 3px rgba(180,150,90,0.3), 0 0 0 6px rgba(160,130,70,0.12);
+    transform: rotateX(72deg);
+    top: 50%; right: -20px;
+    margin-top: -10px;
+    pointer-events: none;
+  }
+
+  .orbit.uranus {
+    width: 700px; height: 700px;
+    animation-duration: 420s;
+  }
+  .orbit.uranus .planet-dot {
+    width: 38px; height: 38px;
+    right: -19px; margin-top: -19px;
+    background: radial-gradient(circle at 35% 35%, #c8f5f5, #7acfcf 40%, #3a9090 70%, #1a5555);
+    box-shadow: 0 0 10px #7acfcf66;
+  }
+
+  .orbit.neptune {
+    width: 800px; height: 800px;
+    animation-duration: 800s;
+  }
+  .orbit.neptune .planet-dot {
+    width: 36px; height: 36px;
+    right: -18px; margin-top: -18px;
+    background: radial-gradient(circle at 35% 35%, #a0b8f8, #3a5ad9 40%, #1a2a8b 70%, #0a1040);
+    box-shadow: 0 0 10px #3a5ad966;
+  }

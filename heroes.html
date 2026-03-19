@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Heroes</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="heroes.css">
+</head>
+<body>
+
+<div class="topbar">
+  <button class="back-btn" onclick="goHome()">← Home</button>
+  <input type="text" id="searchInput" placeholder="Search here..." onkeyup="searchItems()">
+</div>
+
+<div class="categories">
+  <button class="category-btn active" onclick="showCategory('all')">All</button>
+  <button class="category-btn" onclick="showCategory('assassins')">Assassins</button>
+  <button class="category-btn" onclick="showCategory('fighters')">Fighters</button>
+  <button class="category-btn" onclick="showCategory('marksmans')">Marksmans</button>
+  <button class="category-btn" onclick="showCategory('mages')">Mages</button>
+  <button class="category-btn" onclick="showCategory('tanks')">Tanks</button>
+  <button class="category-btn" onclick="showCategory('supports')">Supports</button>
+</div>
+
+<div class="container" id="itemContainer">
+  <a class="card" data-name="aamon" data-category="assassins" href="aamon.html" style="background-image:url('aamon/aamon.png');">
+    <span>Aamon</span>
+  </a>
+</div>
+<script>
+function goHome() {
+  window.location.href = "mlbbhomepage.html";
+}
+
+function showCategory(category) {
+  const cards = document.querySelectorAll('.card');
+  document.querySelectorAll('.category-btn').forEach(btn => btn.classList.remove('active'));
+  event.target.classList.add('active');
+
+  cards.forEach(card => {
+    card.style.display = (category === 'all' || card.dataset.category === category) ? 'flex' : 'none';
+  });
+}
+
+function searchItems() {
+  const input = document.getElementById('searchInput').value.toLowerCase();
+  const cards = document.querySelectorAll('.card');
+  cards.forEach(card => {
+    const name = card.dataset.name.toLowerCase();
+    card.style.display = name.includes(input) ? 'flex' : 'none';
+  });
+}
+</script>
+
+</body>
+</html>

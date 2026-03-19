@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Technology - 2010 Style Wikipedia</title>
+<style>
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+
+  body {
+    font-family: Arial, sans-serif;
+    background-image: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-4.0.1&auto=format&fit=crop&w=1950&q=80'); 
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #000;
+    line-height: 1.6;
+  }
+
+
+  #nav {
+    position: fixed;
+    top: 5%;
+    left: 30%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    z-index: 100;
+  }
+
+  #nav button {
+    padding: 8px 12px;
+    background-color: #f8f9fa;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 10px;
+    transition: background-color 0.2s ease, scale 0.2s ease;
+}
+
+#nav button:hover {
+    background-color: #e2e2e2;
+    scale: 1.05;
+}
+ 
+.main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 80px 20px 200px 20px;
+    background-color: rgba(255,255,255,0.8);
+  }
+
+  h1 {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 2em;
+    margin-bottom: 20px;
+  }
+
+  section {
+    margin-bottom: 50px;
+  }
+
+  h2 {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 4px;
+    margin-bottom: 10px;
+  }
+
+  p {
+    margin-top: 10px;
+    font-size: 1.1em;
+    max-width: 100%;
+  }
+
+
+  #stats {
+    border-top: 1px solid #ccc;
+    padding-top: 20px;
+  }
+
+  .stat {
+    margin-bottom: 15px;
+  }
+
+  .stat h3 {
+    font-size: 1.2em;
+    margin-bottom: 5px;
+  }
+
+  .stat p {
+    font-size: 1em;
+  }
+
+  
+  #goUpBtn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    z-index: 1000;
+    display: none;
+  }
+  #goUpBtn:hover {
+    background: #0056b3;
+  }
+
+
+#hardware {
+  list-style: none;
+  padding-left: 20px;
+}
+#hardware li {
+  margin-bottom: 8px;
+  font-size: 1.1em;
+}
+
+
+#globeContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 50px 0;
+}
+#globe {
+  width: 200px;
+  height: 200px;
+  cursor: pointer;
+  perspective: 800px;
+  margin-bottom: 10px;
+}
+#sphere {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: url('https://upload.wikimedia.org/wikipedia/commons/9/97/The_Earth_seen_from_Apollo_17.jpg') no-repeat center/cover;
+  animation: rotate 20s linear infinite;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+}
+@keyframes rotate {
+  from {transform: rotateY(0deg);}
+  to {transform: rotateY(360deg);}
+}
+h3 {
+  margin-top: 10px;
+  font-size: 1.5em;
+  font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+
+<div id="nav">
+  <button onclick="scrollToSection('intro')">Introduction</button>
+  <button onclick="scrollToSection('what')">What Is Technology?</button>
+  <button onclick="scrollToSection('parts')">Main Parts</button>
+  <button onclick="scrollToSection('stats')">Statistics</button>
+</div>
+
+<!-- Main Content -->
+<div class="main">
+
+<h1 id="intro">Technology</h1>
+
+<section id="what">
+  <h2>What Is Technology?</h2>
+  <p>
+    Technology refers to the collection of tools, systems, and methods that humans create and adopt to solve problems, improve efficiency, and enhance the quality of life. It encompasses a broad range of fields, from simple stone tools used thousands of years ago to complex digital systems and artificial intelligence today.
+  </p>
+  <p>
+    Throughout history, technological advancements have played a crucial role in shaping societies, economies, and cultures. The Industrial Revolution, for example, marked a significant turning point by introducing mechanization and mass production, leading to rapid economic growth and social change.
+  </p>
+  <p>
+    Today, technology continues to evolve rapidly, influencing communication, transportation, healthcare, education, and entertainment. It has become an integral part of daily life, with innovations like smartphones, the internet, and smart devices transforming how we interact with the world.
+  </p>
+  <p>
+    The future of technology holds promise for breakthroughs in areas such as renewable energy, space exploration, and biotechnology, promising to address some of humanity's most pressing challenges.
+  </p>
+</section>
+
+<section id="parts">
+  <h2>Main Parts of Technology</h2>
+  <h3>Hardware</h3>
+  <p>
+    Hardware comprises all the physical components of computers and electronic devices, including processors, memory chips, storage devices, input/output peripherals, and internal circuitry. These components are the foundation that allows software to function, based on my idea about it, the hardware is the building blocks and software is the power lines and pipelines that make the building functional, computers back then, were a harsh hardware component that is so stressful to use of, often needing vast amount of energy cooling systems and monitoring and maintenance, the computation power is low, only used for complex math equations and sending scrambled data intels.
+  </p>
+  <p>
+    Innovations in hardware, such as miniaturization, faster processing speeds, and energy-efficient components, have led to more powerful and portable devices. The development of microprocessors, solid-state drives, and advanced sensors continues to push the boundaries of what technology can achieve, by the time passes the technology we will see how it will advance and evolve, cpu what you see right now might be a quantum processor in the future.
+  </p>
+  <h3>Software</h3>
+  <p>
+    Software includes all the intangible programs, operating systems, applications, and data that instruct hardware on what tasks to perform. It enables devices to do everything from basic calculations to complex simulations, it is the system that allows hardware to work and start computing, back in the 80s software was a problem and needed to have high storage to even run, 1.2 mb back then is your whole storage in a average computer, it only runs simple applications like, searching the web, calculator, playing videos and pictures, sheets and paper workings.
+  </p>
+  <p>
+    The evolution of software—from early operating systems to modern cloud-based applications and AI algorithms—has drastically increased the capabilities of hardware, making devices smarter and more user-friendly, the ai we use in this time is yet still on beta and testing and more updates, but in the future we will see robots operated by ai and companions powered by ai, smart homes, and other more.
+  </p>
+  <h3>Networks</h3>
+  <p>
+    Networks connect computers and devices, enabling data transfer and communication across local and global scales. The internet is the most significant network, linking billions of devices worldwide, you can make your own network at home actually, infact you could make it with just simple components like, computers and modems and storage systems, by connecting some of it you can make a private connectionfor two or more computer. </p>
+  <p>
+    Advances like 5G, fiber optics, and satellite technology continue to improve the speed and reliability of communications, fueling the growth of the Internet of Things (IoT) and remote connectivity, in my idea i want to make a connection system that connects you in a certain device even if you're far on the other side of the globe.
+  </p>
+  <h3>Data</h3>
+  <p>
+    Data is the digital information that is collected, stored, and analyzed to extract insights and make decisions. The explosion of data from sensors, social media, and transactions has transformed industries.
+  </p>
+  <p>
+    Managing and analyzing big data with AI and machine learning allows for predictive analytics, personalized experiences, and automation, shaping future innovations.
+  </p>
+  <h3>Electronics</h3>
+  <p>
+    Electronics involve the design and application of circuits, transistors, and chips that control electrical signals. They are fundamental to all modern electronic devices, from smartphones to medical equipment.
+  </p>
+  <p>
+    Progress in electronics technology, such as flexible circuits and nanotechnology, enables new device forms and functionalities, expanding possibilities for wearable tech and embedded systems.
+  </p>
+  <h3>Artificial Intelligence</h3>
+  <p>
+    AI involves creating computer systems capable of learning, reasoning, and decision-making. It encompasses fields like machine learning, natural language processing, robotics, and computer vision.
+  </p>
+  <p>
+    AI is revolutionizing industries by enabling automation, predictive analytics, and intelligent user interfaces, and it is expected to be a key driver of future technological progress.
+  </p>
+</section>
+
+<section id="stats">
+  <h2>Statistics About Technology</h2>
+  <div class="stat">
+    <h3>Global Internet Users</h3>
+    <p>Over 4.9 billion people worldwide use the internet, representing more than 60% of the global population. This number continues to grow rapidly, especially in developing regions as connectivity infrastructure expands.</p>
+  </div>
+  <div class="stat">
+    <h3>Mobile Device Penetration</h3>
+    <p>More than 80% of adults in many countries own smartphones, making mobile devices the primary means of accessing digital content and services globally. The trend is expected to continue as device affordability improves.</p>
+  </div>
+  <div class="stat">
+    <h3>Artificial Intelligence Market</h3>
+    <p>The AI industry is projected to grow from approximately $93 billion in 2021 to over $300 billion by 2026, with applications spanning healthcare, finance, automotive, and many other sectors.</p>
+  </div>
+  <div class="stat">
+    <h3>Data Creation</h3>
+    <p>It is estimated that over 2.5 quintillion bytes of data are generated daily, driven by IoT sensors, social media, online transactions, and multimedia content, which presents both opportunities and challenges for data management.</p>
+  </div>
+</section>
+
+
+<h2 style="text-align:center; margin-top:50px;">Hardware Components</h2>
+<ul id="hardware">
+  <li>Processors (CPUs and GPUs)</li>
+  <li>Memory Chips (RAM)</li>
+  <li>Storage Devices (HDDs, SSDs)</li>
+  <li>Motherboards</li>
+  <li>Power Supply Units</li>
+  <li>Input Devices (Keyboard, Mouse)</li>
+  <li>Output Devices (Monitors, Printers)</li>
+  <li>Graphics Cards</li>
+  <li>Network Cards and Modems</li>
+  <li>Sensors and Embedded Devices</li>
+</ul>
+
+
+<div id="globeContainer">
+  <div id="globe" onclick="redirectToWebsites()">
+    <div id="sphere"></div>
+  </div>
+  <h3>Explore the Globe</h3>
+</div>
+
+
+<button id="goUpBtn" onclick="scrollToTop()">Go Up</button>
+
+<script>
+  
+  function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({behavior: 'smooth'});
+  }
+
+  
+  window.onscroll = function() {
+    document.body.scrollTop > 300 || document.documentElement.scrollTop > 300 ? 
+      document.getElementById('goUpBtn').style.display = 'block' : 
+      document.getElementById('goUpBtn').style.display = 'none';
+  };
+
+  function scrollToTop() {
+    window.scrollTo({top: 0, behavior: 'smooth'});
+  }
+
+
+  function redirectToWebsites() {
+    const sites = [
+      'https://en.wikipedia.org/wiki/World',
+      'https://www.nasa.gov/',
+      'https://www.un.org/',
+      'https://www.britannica.com/',
+      'https://www.wikipedia.org/',
+      'https://uhmegle.com/',
+      'https://www.facebook.com/steven.p.tungon',
+      'https://1xbet.com/en',
+      'https://d3i6fh83elv35t.cloudfront.net/static/2024/01/epstein-1024x683.jpg',
+    ];
+    const randIndex = Math.floor(Math.random() * sites.length);
+    window.location.href = sites[randIndex];
+  }
+</script>
+</body>
+</html>

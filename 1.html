@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Slot Machine</title>
+  <link rel="stylesheet" href="1.css">
+<script type="text/javascript" src="1.js"></script>
+
+</head>
+<body>
+
+<div class="machine">
+  <h1>just bingoplus my location sir</h1>
+  <p class="subtitle">Match symbols to win • 3 of a kind = JACKPOT</p>
+
+  <div class="reels">
+    <div class="reel" id="reel1">🍒</div>
+    <div class="reel" id="reel2">🍋</div>
+    <div class="reel" id="reel3">🍊</div>
+  </div>
+
+  <!-- Balance & wins -->
+  <div class="stats">
+    <div>Balance: $<span id="balance">50</span></div>
+    <div>Won: $<span id="totalWon">0</span></div>
+    <div>Spins: <span id="spinCount">0</span></div>
+  </div>
+
+  <!-- Bet amount controls -->
+  <div class="bet-row">
+    <button onclick="changeBet(-10)">−10</button>
+    <button onclick="changeBet(-100)">−100</button>
+    <button onclick="changeBet(-1000)">−1000</button>
+    <span>Bet: $<span id="bet">10</span></span>
+    <button onclick="changeBet(+10)">+10</button>
+    <button onclick="changeBet(+100)">+100</button>
+    <button onclick="changeBet(+1000)">+1000</button>
+  </div>
+
+  <!-- Quick bet buttons -->
+  <div class="quick-bets">
+    <button onclick="setBet(balance)">ALL IN</button>
+  </div>
+
+  <button id="spinBtn" onclick="spin()">testing mo kung swerte ka o malas</button>
+
+  <div id="message"></div>
+
+  <!-- Win image appears here -->
+  <div id="winImage"></div>
+
+  <div class="paytable">
+    <h3>PAYTABLE — 2 MATCH = BET × MULT &nbsp;|&nbsp; 3 MATCH = BET × MULT × 3</h3>
+    <div class="pay-grid">
+      <div class="pay-item"><div class="sym">🍒</div><div class="mult">×2</div></div>
+      <div class="pay-item"><div class="sym">🍋</div><div class="mult">×3</div></div>
+      <div class="pay-item"><div class="sym">🍊</div><div class="mult">×5</div></div>
+      <div class="pay-item"><div class="sym">🍇</div><div class="mult">×10</div></div>
+      <div class="pay-item"><div class="sym">⭐</div><div class="mult">×20</div></div>
+      <div class="pay-item"><div class="sym">💎</div><div class="mult">×50</div></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

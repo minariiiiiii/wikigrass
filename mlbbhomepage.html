@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title> Emel 🗣️🔥 </title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="mlbbhomepage.css">
+</head>
+
+<body>
+
+<!-- ===== SIDEBAR ===== -->
+<div id="sideBar" class="sidebar">
+  <span class="close-btn" onclick="closeSidebar()">×</span>
+  <a href="">Don't Click</a>
+  <a href="file_2.html">Back to main homepage</a>
+  <a onclick="toggleDarkMode()" style="cursor:pointer;">Light / Dark Mode</a>
+</div>
+
+<!-- ===== SEARCH BAR ===== -->
+<div class="search-container">
+  <button class="menu-btn" onclick="openSidebar()">☰</button>
+  <input type="text" id="searchBar" onkeyup="searchMenu()" placeholder="Search...">
+</div>
+
+<hr>
+<h1 id="title"> Mobile Legends </h1>
+<hr>
+<p id="desc"> This page is all about Mobile Legends. You can also download skins to inject into your game.<p id="desc">
+ How to inject? Click <a style="text-decoration: none;
+ color: lightblue;" href="tutorial.html">me</a>
+ </p>
+<hr>
+
+<!-- ===== MAIN MENU ===== -->
+<ul id="ul1">
+  <li><a href="heroes.html"><h2>Heroes</h2></a></li>
+  <li><a href="mechanics.html"><h2>Mechanics</h2></a></li>
+  <li><a href="items.html"><h2>Items</h2></a></li>
+  <li><a href="emblems.html"><h2>Emblems</h2></a></li>
+  <li><a href="modes.html"><h2>Modes</h2></a></li>
+  <li><a href="ranks.html"><h2>Ranks</h2></a></li>
+</ul>
+
+<div id="secret">
+  <a href="secret.html" style="color: white;">.</a>
+</div>
+<script>
+function toggleDarkMode() {
+  document.body.classList.toggle("lightmode");
+}
+
+function openSidebar() {
+  document.getElementById("sideBar").style.width = "260px";
+}
+
+function closeSidebar() {
+  document.getElementById("sideBar").style.width = "0";
+}
+
+function searchMenu() {
+  let input = document.getElementById("searchBar").value.toLowerCase();
+  let items = document.querySelectorAll("#ul1 li");
+
+  items.forEach(li => {
+    let text = li.innerText.toLowerCase();
+    li.style.display = text.includes(input) ? "block" : "none";
+  });
+}
+</script>
+
+</body>
+</html>

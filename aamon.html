@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="aamon.css">
+</head>
+
+<body>
+
+<div class="container">
+  <button class="back-btn" onclick="goHome()"> Home </button>
+  <div class="top-section">
+    <div class="category-bar">
+      <a href="aamon.html">Overview</a>
+      <a href="aamon-skins.html">Skins</a>
+      <a href="aamon-lore.html">Lore</a>
+    </div>
+    <div class="hero-info-wrapper">
+      <div class="images card">
+        <img src="aamon/aamon.png">
+        <img src="aamon/aamonmodel.png">
+      </div>
+
+      <div class="info card">
+        <h3 class="info-title">INFO</h3>
+        <p><strong>Release Date:</strong> 26 October 2021</p>
+        <p><strong>Role:</strong> Assassin</p>
+        <p><strong>Specialty:</strong> Chase/Burst</p>
+        <p><strong>Recommended Lane:</strong> Jungle</p>
+        <p><strong>Price:</strong> 32000 or 599</p>
+        <p><strong>Skill Resource:</strong> Mana</p>
+        <p><strong>Damage Type:</strong> Magic</p>
+        <p><strong>Hero Number:</strong> #109</p>
+        <p><strong>Difficulty:</strong> 5</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats-skills-wrapper">
+    <div class="left-side">
+      <div class="stats card">
+        <h3 class="stats-title-card">STATS</h3>
+        <div class="stats-table">
+          <div class="stats-head"><p>Attribute</p><p>Level 1</p><p>Level 15</p></div>
+          <div class="stats-row"><p>HP</p><p>2614</p><p>4742</p></div>
+          <div class="stats-row"><p>HP Regen</p><p>8.0</p><p>14.2</p></div>
+          <div class="stats-row"><p>Mana</p><p>500</p><p>1900</p></div>
+          <div class="stats-row"><p>Mana Regen</p><p>4</p><p>6.8</p></div>
+          <div class="stats-row"><p>Physical Attack</p><p>255</p><p>240</p></div>
+          <div class="stats-row"><p>Magic Power</p><p>0</p><p>0</p></div>
+          <div class="stats-row"><p>Physical Defense</p><p>19</p><p>66</p></div>
+          <div class="stats-row"><p>Magic Defense</p><p>15</p><p>38</p></div>
+          <div class="stats-row"><p>Attack Speed</p><p>1.10</p><p>1.28</p></div>
+          <div class="stats-row"><p>Attack Speed Ratio</p><p>100%</p><p>100%</p></div>
+          <div class="stats-row"><p>Critical Damage</p><p>200%</p><p>200%</p></div>
+          <div class="stats-row"><p>Movement Speed</p><p>250</p><p>250</p></div>
+        </div>
+      </div>
+
+      <div class="new-card card">
+        <h3 class="item-title">Item and Emblem</h3>
+        <p>Note: This item and emblem is based from the top 1 global's build. </p>
+        <img src="items/arcane-boots.png">
+        <img src="items/genius-wand.png">
+        <img src="items/holy-crystal.png">
+        <img src="items/feather-of-heaven.png">
+        <img src="items/divine-glaive.png">
+        <img src="items/winter-crown.png">
+        <div class="emblem">
+          <img src="emblems/mage-emblem.png">
+          <img src="emblems/swift.png">
+          <img src="emblems/seasoned-hunter.png">
+          <img src="emblems/lethal-ignition.png">
+        </div>
+      </div>
+    </div>
+
+    <div class="skills-grid">
+
+<div class="skill-card card">
+  <div class="skill-top">
+    <div class="skill-main">
+      <div class="skill-header">
+        <div class="skill-title-icons">
+          <h3>Passive - Invisible Armor</h3>
+          <div class="skill-icons">
+            <img src="aamon/aamonpassive.png">
+            <img src="aamon/aamonenchanced.png">
+          </div>
+          <p class="skill-type">Conceal Buff</p>
+        </div>
+        <div class="video-card">
+          <img class="passivegif" src="aamon/aamonpassive.gif">
+        </div>
+      </div>
+
+      <p class="skill-desc">Aamon enters the Camouflage state each time he hits an enemy with a skill, during which he cannot be targeted, restores 25 <span class="magic">(+15%Total Magic Power)</span> plus 3% of his lost HP every 0.6s. and gains 60% extra Movement Speed that rapidly decays over 3s.
+Upon leaving the Camouflage state, Aamon immediately resets his Basic Attack's cooldown and enhances his Basic Attacks within the next 2.5s. Each enhanced Basic Attack deals 70 <span class="physical">(+100%Total Physical Attack)</span> <span class="magic"> (+115%Total Magic Power) </span> Magic Damage and reduces Aamon's skill cooldowns by 0.5s. The first enhanced Basic Attack's damage is increased to 120% if Aamon leaves the Camouflage state actively.</p>
+
+      <img class="toggle-btn" src="assets/up.png">
+    </div>
+  </div>
+
+  <div class="skill-extra">
+    <p> Soul Vessel - Icon </p> 
+    <img style="width: 15%;" src="aamon/aamonsvpassive.png">
+  </div>
+</div>
+
+<div class="skill-card card">
+  <div class="skill-top">
+    <div class="skill-main">
+      <div class="skill-header">
+        <div class="skill-title-icons">
+          <h3>Skill 1 - Soul Shards</h3>
+          <div class="skill-icons"><img src="aamon/aamonskill1.png"></div>
+          <p class="skill-type">Damage / Buff</p>
+          <div class="skill1desc">
+            <p> Base Cooldown: 9 seconds </p>
+            <p> Base Mana Cost: <span class="magic"> 60 </span></p>
+          </div>
+        </div>
+
+        <div class="video-card">
+          <img class="passivegif" src="aamon/aamonskill1.gif">
+        </div>
+      </div>
+
+      <p class="skill-desc"><span style="font-weight: bold;">Passive</span>: Aamon charges his armor each time he casts a skill or hits an enemy with a skill or enhanced Basic Attack. At 5 charges, Aamon throws 5 shards at the target on his next attack, each shard dealing 50 <span class="magic">(+15%Total Magic Power)</span> Magic Damage. The shards will then scatter around the target.</p>
+
+<p><span style="font-weight: bold;">Active</span>: Aamon throws a shard at a nearby enemy, dealing 175 <span class="magic">(+60%Total Magic Power) </span> Magic Damage.</p>
+
+<img class="toggle-btn" src="assets/up.png">
+    </div>
+  </div>
+
+  <div class="skill-extra">
+
+<table class="scaling-table">
+<tr>
+<th>Level-up Scaling</th>
+<th>Lv.1</th>
+<th>Lv.2</th>
+<th>Lv.3</th>
+<th>Lv.4</th>   
+<th>Lv.5</th>
+<th>Lv.6</th>
+</tr>
+
+<tr>
+<td> Cooldown </td>
+<td>9.0</td>
+<td>8.5</td>
+<td>8.0</td>
+<td>7.5</td>
+<td>7.0</td>
+<td>6.5</td>
+</tr>
+
+<tr>
+<td>Skill Cost</td>
+<td>60</td>
+<td>66</td>
+<td>72</td>
+<td>78</td>
+<td>84</td>
+<td>90</td>
+</tr>
+
+<tr>
+<td>Base Damage (Passive)</td>
+<td>40</td>
+<td>52</td>
+<td>64</td>
+<td>76</td>
+<td>88</td>
+<td>100</td>
+</tr>
+
+<tr>
+<td>Base Damage (Active)</td>
+<td>150</td>
+<td>180</td>
+<td>210</td>
+<td>240</td>
+<td>270</td>
+<td>300</td>
+</tr>
+</table>
+
+<p style="color: orange;"> Soul Vessel - Icon </p>
+<img class="card" style="width: 15%;" src="aamon/aamonsv1.png">
+
+</div>
+</div>
+
+<div class="skill-card card">
+<div class="skill-top">
+<div class="skill-main">
+
+<div class="skill-header">
+<div class="skill-title-icons">
+<h3>Skill 2 - Slayer Shards</h3>
+<div class="skill-icons"><img src="aamon/aamonskill2.png"></div>
+
+<p class="skill-type">Camouflage / Damage</p>
+
+<div class="skill2desc">
+<p> Base Cooldown: 15 seconds </p>
+<p> Base Mana Cost: <span class="magic"> 50 </span></p>
+</div>
+</div>
+
+<div class="video-card">
+<img class="passivegif" src="aamon/aamonskill2.gif">
+</div>
+
+</div>
+
+<p class="skill-desc">Aamon throws a shard forward, dealing 120 <span class="magic">(+50%Total Magic Power)</span> Magic Damage to enemies along the way. The shard will return to Aamon after a short delay and allow him to enter the Camouflage state.
+If the shard hits a non-minion enemy it'll slow them by 50% for 2s and return to Aamon immediately.</p>
+
+<img class="toggle-btn" src="assets/up.png">
+
+</div>
+</div>
+
+<div class="skill-extra">
+
+<table class="scaling-table">
+<tr>
+<th>Level-up Scaling</th>
+<th>Lv.1</th>
+<th>Lv.2</th>
+<th>Lv.3</th>
+<th>Lv.4</th>
+<th>Lv.5</th>
+<th>Lv.6</th>
+</tr>
+
+<tr>
+<td>Skill Cost</td>
+<td>50</td>
+<td>56</td>
+<td>62</td>
+<td>68</td>
+<td>74</td>
+<td>80</td>
+</tr>
+
+<tr>
+<td>Cooldown</td>
+<td>15.0</td>
+<td>14.5</td>
+<td>14.0</td>
+<td>13.5</td>
+<td>13.0</td>
+<td>12.5</td>
+</tr>
+
+<tr>
+<td>Base Damage</td>
+<td>120</td>
+<td>140</td>
+<td>160</td>
+<td>180</td>
+<td>200</td>
+<td>220</td>
+</tr>
+</table>
+
+<p style="color: orange;"> Soul Vessel - Icon </p>
+<img class="card" style="width: 15%;" src="aamon/aamonsv2.png">
+
+</div>
+</div>
+
+<div class="skill-card card">
+<div class="skill-top">
+<div class="skill-main">
+
+<div class="skill-header">
+<div class="skill-title-icons">
+
+<h3>Ultimate - Endless Shards</h3>
+<div class="skill-icons"><img src="aamon/aamonult.png"></div>
+
+<p class="skill-type">Burst</p>
+
+<div class="ultimatedesc">
+<p> Base Cooldown: 46 seconds </p>
+<p> Base Mana Cost: <span class="magic"> 150 </span></p>
+</div>
+
+</div>
+
+<div class="video-card">
+<img class="passivegif" src="aamon/aamonult.gif">      
+</div>
+
+</div>
+
+<p class="skill-desc">Aamon throws all shards at a designated enemy and slows them by 30% for 1.5 seconds. After a short delay, the shards will fly to the enemy's location again, each dealing 90–110 <span class="magic">(+24% Total Magic Power)</span>–150–180 <span class="magic">(+40% Total Magic Power)</span> Magic Damage.
+The number of shards increases with Aamon's armor charges and the shards on the ground (8-25). The damage dealt increases with the target's lost HP, to the maximum when the target's HP is below 30%. The same target takes [50%] less damage from subsequent attacks.</p>
+
+<img class="toggle-btn" src="assets/up.png">
+
+</div>
+</div>
+
+<div class="skill-extra">
+
+<table class="scaling-table">
+<tr>
+<th>Level-up Scaling</th>
+<th>Lv.1</th>
+<th>Lv.2</th>
+<th>Lv.3</th>
+</tr>
+
+<tr>
+<td>Skill Cost</td>
+<td>150</td>
+<td>170</td>
+<td>190</td>
+</tr>
+
+<tr>
+<td>Cooldown</td>
+<td>46.0</td>
+<td>42.0</td>
+<td>38.0</td>
+</tr>
+
+<tr>
+<td>Minimum Damage</td>
+<td>90</td>
+<td>100</td>
+<td>110</td>
+</tr>
+
+<tr>
+<td>Maximum Damage</td>
+<td>150</td>
+<td>165</td>
+<td>180</td>
+</tr>
+
+</table>
+
+<p style="color: orange;"> Soul Vessel - Icon </p>
+
+<img class="card" style="width: 15%;" src="aamon/aamonsv3.png">
+
+<h3> Calculations </h3>
+
+<img class="card" style="width: 70%;
+background-color: white;" src="aamon/calculations.svg">
+
+</div>
+</div>
+
+<script>  
+function goHome() {  
+window.location.href = "heroes.html";
+}  
+
+document.querySelectorAll(".toggle-btn").forEach(btn => {  
+btn.addEventListener("click", () => {  
+const card = btn.closest(".skill-card");  
+card.classList.toggle("expanded");  
+btn.src = card.classList.contains("expanded") ? "assets/down.png" : "assets/up.png";  
+});  
+});  
+</script>  
+
+</body>  
+</html>

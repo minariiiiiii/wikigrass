@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>WIKI GRASS homepage</title>
+    <style>
+        body { background-color: lightslategray; font-family: sans-serif; }
+
+        /* HEADER & TITLES */
+        #title {
+            background-color: aquamarine; 
+            font-family: Palatino,'Palatino Linotype',serif; 
+            padding: 10px; 
+            width: 100%;
+            border-radius: 20px;
+            font-weight: bolder; 
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        #homepage {
+            background-color: lightyellow; 
+            padding: 10px; 
+            border-radius: 50px; 
+            display: inline-block;
+            text-align: center;
+        }
+
+        #desc {
+            background-color: floralwhite; 
+            padding: 15px; 
+            border-radius: 20px; 
+            display: block;
+            margin: 10px 0;
+        }
+
+        /* SEARCH BAR */
+        #myInput {
+            background-image: url('https://icons.veryicon.com/png/o/miscellaneous/designer-icon-1/searchbar.png');
+            background-position: 10px center;
+            background-size: 25px;
+            background-repeat: no-repeat;
+            background-color: #dedede;
+            font-size: 16px;
+            padding: 12px 20px 12px 45px;
+            border: 1px solid #ccc;
+            width: 90%;
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        /* --- THE FLEX LAYOUT --- */
+        .content-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .ads1, .ads2 {
+            width: 250px; 
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            height: 500px;
+        }
+
+        #myUL {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            flex-grow: 1; /* Takes up center space */
+            display: flex;
+            flex-direction: column; /* Keeps links in a column */
+            align-items: center;
+        }
+
+        #myUL li { width: 100%; display: flex; justify-content: center; }
+
+        #myUL li a {
+            border: 1px solid black;
+            text-align: center;
+            display: block;
+            border-radius: 30px;
+            margin-top: 10px;
+            background-color: #cfcfcf;
+            padding: 12px;
+            text-decoration: none;
+            font-size: 15px;
+            width: 80%;
+            font-family: papyrus, serif;
+             background-image: linear-gradient(180deg, #070aa7, #4872ca, #c8c7f7);
+             color: black;
+        }
+
+        /* ABOUT SECTION & ANIMATION */
+        .buttons { overflow: hidden; width: 100%; background-color: yellow; padding: 10px 0; margin: 20px 0; }
+        .move { white-space: nowrap; display: inline-block; animation: scroll-right 20s linear infinite; font-weight: bold; }
+        
+        @keyframes scroll-right {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100vw); }
+        }
+
+        .about-section {
+            background-color: lightskyblue; 
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="title">WIKI GRASS <img src="assets/SelectorScreen_Leaf1.png" style="height:30px;"></h1>
+
+    <div style="text-align: center;">
+        <h2 id="homepage">THIS IS THE HOMEPAGE</h2>
+        <p id="desc">You are in the wiki grass home page. Seek for knowledge and you'll receive a dose of knowledge!</p>
+    </div>
+
+    <div class="buttons">
+        <p class="move">wiki grass [o] wiki grass [o] wiki grass [o] wiki grass [o] wiki grass [o] wiki grass [o] wiki grass [o] </p>
+    </div>
+
+    <input type="text" id="myInput" onkeyup="myFunction()" placeholder="Search topics...">
+
+    <div class="content-row">
+        <a href="https://en.wikipedia.org/wiki/Mina_(Japanese_singer)">
+            <img class="ads1" src="assets/ad1.jpeg" alt="Ad 1">
+        </a>
+
+        <ul id="myUL">
+            <li><a href="TECHNOLOGY_patch1.html"><h2>Technology?</h2></a></li>
+            <li><a href="animals_patch2.html"><h2>Animals?</h2></a></li>
+            <li><a href="Entertainment_patch1.html"><h2>Entertainment?</h2></a></li>
+            <li><a href="Knowledge_patch1.html"><h2>Knowledge?</h2></a></li>
+        </ul>
+
+        <a href="https://en.wikipedia.org/wiki/Sana_(singer)">
+            <img class="ads2" src="assets/ads2.png" alt="Ad 2">
+        </a>
+    </div>
+
+    <div class="about-section">
+        <h1 style="text-align: center;"><span>ABOUT US [!]</span></h1>
+        <p>We are a group of students who designed this website to serve as a Wikipedia for learning students. Find the best result and find out all about it!</p>
+        <p>We acquire knowledge you seek. For any misinformation, please contact our developer team.</p>
+        <p style="font-size: 24px; background: lightgray; padding: 10px; border-radius: 10px;">We start off to a big start!<br> What do you want to learn about?</p>
+        <p>For more questions please contact 9218-1923-2134</p>
+    </div>
+
+    <script>
+    function myFunction() {
+        var input, filter, ul, li, a, i, txtValue;
+        input = document.getElementById('myInput');
+        filter = input.value.toUpperCase();
+        ul = document.getElementById("myUL");
+        li = ul.getElementsByTagName('li');
+
+        for (i = 0; i < li.length; i++) {
+            a = li[i].getElementsByTagName("a")[0];
+            txtValue = a.textContent || a.innerText;
+            if (txtValue.toUpperCase().indexOf(filter) > -1) {
+                li[i].style.display = "";
+            } else {
+                li[i].style.display = "none";
+            }
+        }
+    }
+    </script>
+</body>
+</html>
